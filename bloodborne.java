@@ -7,6 +7,8 @@ public class bloodborne{
 
         System.out.print("Start now");
 
+        System.out.print("Start now");
+
         
         
 
