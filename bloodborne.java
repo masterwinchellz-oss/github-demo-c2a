@@ -5,6 +5,8 @@ public class bloodborne{
 
         System.out.print("YOU DIED");
 
+        System.out.print("Start now");
+
 
     }
 }
