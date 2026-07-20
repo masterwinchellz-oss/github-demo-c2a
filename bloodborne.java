@@ -1,0 +1,10 @@
+public class bloodborne{
+    public static void main(String [] args){
+
+        System.out.println("BLOODBORNE");
+
+        System.out.print("YOU DIED");
+
+
+    }
+}
