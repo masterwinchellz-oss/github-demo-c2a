@@ -9,7 +9,9 @@ public class bloodborne{
 
         System.out.print("status");
 
-         System.out.print("son am crine");
+        System.out.print("son am crine");
+
+        System.out.print("SONNNNNN");
 
         
         
